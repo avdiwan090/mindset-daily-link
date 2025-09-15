@@ -1,0 +1,15 @@
+Mindset Daily Link Page
+-------------------------
+
+This is a simple link-in-bio website for Instagram.
+
+Links included:
+- Instagram profile
+- Featured motivational post
+- Contact via email (ak028085@gmail.com)
+- Newsletter (placeholder for now)
+
+How to use:
+1. Upload the folder to Netlify (https://app.netlify.com/drop) or GitHub Pages.
+2. You'll get a live link (e.g., https://mindsetdaily.netlify.app).
+3. Replace the placeholder Newsletter link (#) with a real signup form later if you want.
